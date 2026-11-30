@@ -1,14 +1,14 @@
 [
   {
-    "path": "/floyd-li/1701_Project/blob/master/README.md",
-    "title": "/blob/master/README.md",
+    "path": "/floyd-li/1701_Project",
+    "title": "Overview",
     "count": 2,
     "uniques": 2
   },
   {
-    "path": "/floyd-li/1701_Project",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
+    "path": "/floyd-li/1701_Project/blob/master/README.md",
+    "title": "/blob/master/README.md",
+    "count": 2,
+    "uniques": 2
   }
 ]

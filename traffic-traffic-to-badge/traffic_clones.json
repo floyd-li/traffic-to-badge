@@ -6533,14 +6533,14 @@
       "uniques": 4
     },
     {
-      "timestamp": "2026-11-15T00:00:00Z",
-      "count": 17,
-      "uniques": 11
-    },
-    {
       "timestamp": "2026-11-16T00:00:00Z",
       "count": 4,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-11-15T00:00:00Z",
+      "count": 17,
+      "uniques": 11
     },
     {
       "timestamp": "2026-11-17T00:00:00Z",

@@ -334,6 +334,36 @@
 [![clones per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-openwrt_config/clones_per_week.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-openwrt_config)
 ```
 
+## 📚 [semi-utils-x](https://github.com/floyd-li/traffic-to-badge/tree/traffic/traffic-semi-utils-x)
+
+### 📷 Badges without link of [semi-utils-x](https://github.com/floyd-li/traffic-to-badge/tree/traffic/traffic-semi-utils-x)
+
+![views](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views.svg)
+![views per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views_per_week.svg)
+![clones](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones.svg)
+![clones per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones_per_week.svg)
+
+```markdown
+![views](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views.svg)
+![views per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views_per_week.svg)
+![clones](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones.svg)
+![clones per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones_per_week.svg)
+```
+
+### 🔗 Badges with link of [semi-utils-x](https://github.com/floyd-li/traffic-to-badge/tree/traffic/traffic-semi-utils-x)
+
+[![views](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+[![views per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views_per_week.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+[![clones](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+[![clones per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones_per_week.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+
+```markdown
+[![views](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+[![views per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/views_per_week.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+[![clones](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+[![clones per week](https://raw.githubusercontent.com/floyd-li/traffic-to-badge/traffic/traffic-semi-utils-x/clones_per_week.svg)](https://github.com/floyd-li/traffic-to-badge/tree/traffic#-semi-utils-x)
+```
+
 ## 📚 [traffic-to-badge](https://github.com/floyd-li/traffic-to-badge/tree/traffic/traffic-traffic-to-badge)
 
 ### 📷 Badges without link of [traffic-to-badge](https://github.com/floyd-li/traffic-to-badge/tree/traffic/traffic-traffic-to-badge)

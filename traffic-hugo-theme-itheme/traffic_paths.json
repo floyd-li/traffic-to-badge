@@ -1,15 +1,15 @@
 [
   {
-    "path": "/floyd-li/hugo-theme-itheme/issues",
-    "title": "/issues",
+    "path": "/floyd-li/hugo-theme-itheme",
+    "title": "Overview",
     "count": 2,
     "uniques": 2
   },
   {
-    "path": "/floyd-li/hugo-theme-itheme",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
+    "path": "/floyd-li/hugo-theme-itheme/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/floyd-li/hugo-theme-itheme/blob/master/README_CN.md",
@@ -44,12 +44,6 @@
   {
     "path": "/floyd-li/hugo-theme-itheme/issues/25",
     "title": "/issues/25",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/floyd-li/hugo-theme-itheme/issues/28",
-    "title": "/issues/28",
     "count": 1,
     "uniques": 1
   }

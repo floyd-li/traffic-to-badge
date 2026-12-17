@@ -6208,14 +6208,14 @@
       "uniques": 94
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 140,
-      "uniques": 112
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 163,
       "uniques": 92
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 140,
+      "uniques": 112
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",

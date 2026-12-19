@@ -1,6 +1,6 @@
 {
-  "count": 13108,
-  "uniques": 7465,
+  "count": 13112,
+  "uniques": 7469,
   "clones": [
     {
       "timestamp": "2023-04-06T00:00:00Z",
@@ -6213,11 +6213,6 @@
       "uniques": 112
     },
     {
-      "timestamp": "2026-12-04T00:00:00Z",
-      "count": 26,
-      "uniques": 24
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 163,
       "uniques": 92
@@ -6226,6 +6221,11 @@
       "timestamp": "2026-12-05T00:00:00Z",
       "count": 69,
       "uniques": 52
+    },
+    {
+      "timestamp": "2026-12-04T00:00:00Z",
+      "count": 26,
+      "uniques": 24
     },
     {
       "timestamp": "2026-12-06T00:00:00Z",
@@ -6281,6 +6281,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 17,
       "uniques": 17
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     }
   ]
 }

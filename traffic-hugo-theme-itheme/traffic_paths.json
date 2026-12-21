@@ -2,8 +2,8 @@
   {
     "path": "/floyd-li/hugo-theme-itheme",
     "title": "Overview",
-    "count": 3,
-    "uniques": 3
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/floyd-li/hugo-theme-itheme/issues",
@@ -18,20 +18,14 @@
     "uniques": 1
   },
   {
-    "path": "/floyd-li/hugo-theme-itheme/blob/master/images/screenshot.png",
-    "title": "/blob/master/images/screenshot.png",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/floyd-li/hugo-theme-itheme/blob/master/theme.toml",
-    "title": "/blob/master/theme.toml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/floyd-li/hugo-theme-itheme/issues/10",
     "title": "/issues/10",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/floyd-li/hugo-theme-itheme/issues/21",
+    "title": "/issues/21",
     "count": 1,
     "uniques": 1
   },

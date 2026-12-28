@@ -2,8 +2,8 @@
   {
     "path": "/floyd-li/hugo-theme-itheme",
     "title": "Overview",
-    "count": 4,
-    "uniques": 4
+    "count": 6,
+    "uniques": 5
   },
   {
     "path": "/floyd-li/hugo-theme-itheme/issues/28",
@@ -30,6 +30,12 @@
     "uniques": 2
   },
   {
+    "path": "/floyd-li/hugo-theme-itheme/issues/7",
+    "title": "/issues/7",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/floyd-li/hugo-theme-itheme/blob/master/LICENSE",
     "title": "/blob/master/LICENSE",
     "count": 1,
@@ -50,12 +56,6 @@
   {
     "path": "/floyd-li/hugo-theme-itheme/issues/10",
     "title": "/issues/10",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/floyd-li/hugo-theme-itheme/issues/14",
-    "title": "/issues/14",
     "count": 1,
     "uniques": 1
   }

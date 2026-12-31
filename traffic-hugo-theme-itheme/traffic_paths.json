@@ -2,13 +2,7 @@
   {
     "path": "/floyd-li/hugo-theme-itheme",
     "title": "Overview",
-    "count": 5,
-    "uniques": 4
-  },
-  {
-    "path": "/floyd-li/hugo-theme-itheme/issues/28",
-    "title": "/issues/28",
-    "count": 3,
+    "count": 4,
     "uniques": 3
   },
   {
@@ -20,6 +14,12 @@
   {
     "path": "/floyd-li/hugo-theme-itheme/issues/21",
     "title": "/issues/21",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/floyd-li/hugo-theme-itheme/issues/28",
+    "title": "/issues/28",
     "count": 2,
     "uniques": 2
   },
